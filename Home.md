@@ -9,6 +9,8 @@ The ChatApp program is designed using Socket Programming. It connects to a TCP s
 
 ![](https://raw.githubusercontent.com/einaraglen/ChatApp/master/ChatApp/wiki/connected.png)
 
+![](https://raw.githubusercontent.com/einaraglen/ChatApp/master/ChatApp/wiki/public.png)
+
 ![](https://raw.githubusercontent.com/einaraglen/ChatApp/master/ChatApp/wiki/priv1.png)
 
 ![](https://raw.githubusercontent.com/einaraglen/ChatApp/master/ChatApp/wiki/priv2.png)
